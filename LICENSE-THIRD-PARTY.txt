@@ -1,0 +1,14 @@
+GMSupabase contains this work of others:
+
+- The demo's font picture (source/GMSupabase_gml/fonts/fnt_ui) is made from Noto Sans,
+  Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic),
+  under the SIL Open Font License 1.1 (text: https://openfontlicense.org). The extension itself doesn't need it.
+
+- test_server/supabase/config.jsonc is the configuration file the Supabase CLI writes (https://github.com/supabase/cli,
+  MIT License, Copyright (c) 2021 Supabase, Inc.), with a few settings changed for the tests.
+
+No Supabase code is included. GMSupabase is written in GML from Supabase's public documents and talks to Supabase's
+public interfaces (Auth, PostgREST, Realtime, Storage, Edge Functions). The SHA-256 code follows FIPS 180-4.
+
+Supabase and the Supabase logo are trademarks of Supabase Inc. GitHub, Google, Discord, Apple and the other sign-in
+providers named in the documents belong to their owners. This project isn't made or approved by Supabase or by them.

@@ -1,0 +1,10 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMSupabase_realtime",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMSupabase_realtime",
+  "parent":{"name":"GMSupabase","path":"folders/GMSupabase.yy",},
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

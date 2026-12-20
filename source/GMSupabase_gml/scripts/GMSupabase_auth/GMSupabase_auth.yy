@@ -1,0 +1,10 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMSupabase_auth",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMSupabase_auth",
+  "parent":{"name":"GMSupabase","path":"folders/GMSupabase.yy",},
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

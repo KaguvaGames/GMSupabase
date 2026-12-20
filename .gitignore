@@ -1,0 +1,12 @@
+# what builds and tests leave behind
+output/
+_work/
+__pycache__/
+*.pyc
+.DS_Store
+# keys of a local test project never go in the repo
+gmsupabase_test_key.txt
+gmsupabase_demo.txt
+.env
+test_server/supabase/.temp/
+test_server/supabase/.branches/
