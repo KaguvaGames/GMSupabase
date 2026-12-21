@@ -66,6 +66,11 @@ Native would only be needed for things GML can't do: deep links on phones (for O
 - **Community:** nothing for GameMaker found in web searches, on GitHub or under itch.io's "supabase" tag (8 tools there, for Godot, Unity and web apps). On GitHub, GML code that mentions Supabase is one game project with a single hand-written REST insert. The nearest GameMaker libraries are database or Firebase helpers that don't talk to Supabase.
 - **Name and brand:** Supabase's brand page asks for "Supabase" written as one word with a capital S, logos used only to refer to Supabase and never changed, and notes that "Supabase" and its logo are Supabase Inc.'s trademarks. It says nothing about product names that contain "Supabase"; many community libraries do (supabase-dart, supabase-csharp, supabase-godot...). This project uses the name only to say what it works with, uses no Supabase logo, and says in the README, the code and the licence notes that it isn't made or approved by Supabase. Whether "GMSupabase" is fine as a public name is the owner's call (ask Supabase if in doubt).
 
+## Support
+
+GMSupabase is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
+
 ## Licence
 
 Free to use, also in games you sell: put "Uses GMSupabase by Kaguva Games" in the credits. See [LICENSE](LICENSE) and [LICENSE-THIRD-PARTY.txt](LICENSE-THIRD-PARTY.txt).
