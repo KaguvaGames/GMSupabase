@@ -21,6 +21,19 @@ supabase_from("scores").select("name,points").order("points", false).limit(10).r
 
 [Guide](docs/GUIDE.md) with every function, the project setup and the security rules. [Hand-over notes](docs/HANDOFF.md). [Local test server](test_server/README.md).
 
+## When to use it
+
+**A good choice for:**
+
+- Player accounts, cloud saves and live leaderboards without writing a server, on all six platforms and in plain GML.
+- Rules in the database that decide what each player may read and change, with guest players and e-mail logins.
+
+**Better with something else:**
+
+- Saves that stay on one device: ini files, buffers or GMSQLite need no account and no internet.
+- Fast action between players: use GameMaker's network functions or GMRollback. Its live messages go through a web service.
+- Games already built on Google's services: YoYo has Firebase extensions. This one has only been tested on a local Supabase.
+
 ## Try it
 
 1. Make a project on supabase.com (free), or run a local one with the Supabase CLI ([test_server/README.md](test_server/README.md)).
