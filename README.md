@@ -81,11 +81,11 @@ Native would only be needed for things GML can't do: deep links on phones (for O
 
 ## Support
 
-GMSupabase is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+GMSupabase is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva
 on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
 
 ## Licence
 
-Free to use, also in games you sell: put "Uses GMSupabase by Kaguva Games" in the credits. See [LICENSE](LICENSE) and [LICENSE-THIRD-PARTY.txt](LICENSE-THIRD-PARTY.txt).
+Free to use, also in games you sell: put "Uses GMSupabase by Kaguva" in the credits. See [LICENSE](LICENSE) and [LICENSE-THIRD-PARTY.txt](LICENSE-THIRD-PARTY.txt).
 
 Supabase and the Supabase logo are trademarks of Supabase Inc. This project isn't made or approved by Supabase.
